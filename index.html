@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Smart Task Manager</h1>
+
+      <!-- Task Form -->
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title *" />
+        <textarea id="description" placeholder="Description"></textarea>
+
+        <select id="priority">
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+
+        <input type="date" id="dueDate" />
+
+        <button type="submit">Add Task</button>
+        <p class="error" id="errorMsg"></p>
+      </form>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button onclick="setFilter('all')">All</button>
+        <button onclick="setFilter('completed')">Completed</button>
+        <button onclick="setFilter('pending')">Pending</button>
+        <button onclick="setFilter('high')">High Priority</button>
+      </div>
+
+      <!-- Task List -->
+      <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
